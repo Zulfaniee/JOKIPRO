@@ -1,0 +1,20 @@
+{
+    "name": "mljoki/pro",
+    "description": "ML Joki Pro – login & service ordering system with dark gaming UI",
+    "type": "project",
+    "require": {
+        "php": ">=8.0",
+        "laravel/framework": "^13.0",
+        "laravel/tinker": "^2.10"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/",
+            "Database\\Factories\\": "database/factories/",
+            "Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "scripts": {
+        "post-autoload-dump": "@php artisan package:discover --ansi"
+    }
+}
